@@ -11,5 +11,5 @@ Esta es la wiki del Trabajo de Ingeniera de Software 2 !
 
 ## Documentación
 
-[Entrevista1](https://github.com/seebaa7/trabajoIngenieria2/blob/gh-pages/Entrevista%201.doc)
-[SRS](trabajoIngenieria2/SRS.odt)
+-[Entrevista1](https://github.com/seebaa7/trabajoIngenieria2/blob/gh-pages/Entrevista%201.doc).
+-[SRS](trabajoIngenieria2/SRS.odt).
