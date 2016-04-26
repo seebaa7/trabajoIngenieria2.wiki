@@ -11,6 +11,6 @@ Esta es la wiki del Trabajo de Ingeniera de Software 2 !
 
 ## Documentación
 
-1. [Entrevista1](https://drive.google.com/open?id=0B4mO-cFVbXI4cTZZNVliVUdGNzA).
-2. [SRS](https://drive.google.com/open?id=0B4mO-cFVbXI4YmsxeE5NbEJSZW8).
+1. [Entrega1](https://github.com/seebaa7/trabajoIngenieria2/wiki/sad:).
+
 3. [ModeladoConceptual] (https://drive.google.com/open?id=0B4mO-cFVbXI4YlBCRVB5ZHlYazg).
