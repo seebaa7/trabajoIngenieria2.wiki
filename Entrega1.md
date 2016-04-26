@@ -1,4 +1,4 @@
- ### En esta pagina se encuentran todos los archivos pertenecientes a la entrega
+### En esta pagina se encuentran todos los archivos pertenecientes a la entrega
 ###  numero 1, con sus respectivas modificaciones.
 
 
