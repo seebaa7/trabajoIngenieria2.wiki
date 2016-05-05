@@ -14,3 +14,5 @@ Esta es la wiki del Trabajo de Ingeniera de Software 2 !
 1. [Entrega1](https://github.com/seebaa7/trabajoIngenieria2/wiki/Entrega1).
 
 2. [Entrega2] (https://github.com/seebaa7/trabajoIngenieria2/wiki/Entrega2).
+
+3. [Entrega3] (https://github.com/seebaa7/trabajoIngenieria2/wiki/Entrega3).
