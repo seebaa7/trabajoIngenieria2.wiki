@@ -2,6 +2,6 @@
 
 [Diseño de Interfaces](https://drive.google.com/open?id=0B9LDrcTl-Qo0Y2huU0p4cFE3QjA)
 
-[PGP](https://drive.google.com/open?id=0B9LDrcTl-Qo0V2t5ZEtCN29PRjA)
+[PGP TratamientoDeRiesgos](https://drive.google.com/open?id=0B9LDrcTl-Qo0V2t5ZEtCN29PRjA)
     
 
